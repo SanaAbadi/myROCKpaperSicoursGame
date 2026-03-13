@@ -21,11 +21,6 @@ A simple Rock Paper Scissors game built with C# and Windows Forms (.NET).
 2. Open `myROCKpaperSicoursGame.sln` in Visual Studio
 3. Press **F5** to build and run
 
-## Screenshots
-
-> Add a screenshot of your game here
-
----
 
 ## Problems Faced & How They Were Fixed
 
